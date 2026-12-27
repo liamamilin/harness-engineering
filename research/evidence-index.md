@@ -1,6 +1,6 @@
 # 统一证据索引 V0.1
 
-更新：2026-12-28。共 75 条产品证据（42 S、33 D），另有三条本地实验 O；推论 I 单独记录，不视为实证。编号保留历史兼容（C01/A01/G01/O01 等初始编号均为 D；A-D04 等沿用既有）。每行的案例链接指向原始主张、完整多来源与限定；来源栏只列首要链接。D 中固定仓库说明有 commit 但仍是文档，不计 S。P 编号见 [问题地图](../cognition/problem-map.md)。
+更新：2026-12-28。共 97 条产品证据（59 S、38 D），另有四条本地实验 O；推论 I 单独记录，不视为实证。编号保留历史兼容（C01/A01/G01/O01 等初始编号均为 D；A-D04 等沿用既有）。每行的案例链接指向原始主张、完整多来源与限定；来源栏只列首要链接。D 中固定仓库说明有 commit 但仍是文档，不计 S。P 编号见 [问题地图](../cognition/problem-map.md)。
 
 | ID | 类型 | 机制 | 案例 | 来源 / 版本 | 对应问题 | 局限 |
 |---|---|---|---|---|---|---|
@@ -80,6 +80,29 @@
 | OH-S02 | S | 状态持久化 | [原记录](cases/source-audit-02.md) | [29b3f1b7f596](https://github.com/OpenHands/software-agent-sdk/blob/29b3f1b7f596732e7ef3c75aa9e08fbe6290df49/openhands-sdk/openhands/sdk/conversation/state.py#L783-L828) | P07 | SDK，非全部产品 |
 | OH-S03 | S | 运行退出 | [原记录](cases/source-audit-02.md) | [29b3f1b7f596](https://github.com/OpenHands/software-agent-sdk/blob/29b3f1b7f596732e7ef3c75aa9e08fbe6290df49/openhands-sdk/openhands/sdk/conversation/impl/local_conversation.py#L2985-L3024) | P06 P13 | SDK，非全部产品 |
 
+| C-S11 | S | 供应商 wire API | [原记录](cases/source-audit-04.md) | [fbcfc5c19f3a](https://github.com/openai/codex/blob/fbcfc5c19f3a8a77f6c282f4ef7a792c1849fc16/codex-rs/model-provider-info/src/lib.rs#L119-L148) | P02 | Codex 开放 model-provider-info |
+| C-S12 | S | 错误分类、退避、传输 fallback | [原记录](cases/source-audit-04.md) | [fbcfc5c19f3a](https://github.com/openai/codex/blob/fbcfc5c19f3a8a77f6c282f4ef7a792c1849fc16/codex-rs/core/src/responses_retry.rs#L134-L200) | P02 P06 P13 | 固定快照，未运行 |
+| C-S13 | S | 共享 work gate 与预算提醒 | [原记录](cases/source-audit-04.md) | [fbcfc5c19f3a](https://github.com/openai/codex/blob/fbcfc5c19f3a8a77f6c282f4ef7a792c1849fc16/codex-rs/core/src/session/rollout_budget.rs#L13-L39) | P06 P13 | host 政策不一定公开 |
+| C-S14 | S | 用量入账状态 | [原记录](cases/source-audit-04.md) | [fbcfc5c19f3a](https://github.com/openai/codex/blob/fbcfc5c19f3a8a77f6c282f4ef7a792c1849fc16/codex-rs/core/src/session/rollout_budget.rs#L116-L150) | P02 P13 | 非外部账单证明 |
+| O-S11 | S | provider package/timeout | [原记录](cases/source-audit-04.md) | [24069cd33324](https://github.com/anomalyco/opencode/blob/24069cd333249f55fa7efa7165931ef2b442c5b6/packages/core/src/provider.ts#L53-L96) | P02 P13 | V2 固定快照 |
+| O-S12 | S | 能力适配、请求与缓存 | [原记录](cases/source-audit-04.md) | [24069cd33324](https://github.com/anomalyco/opencode/blob/24069cd333249f55fa7efa7165931ef2b442c5b6/packages/core/src/session/model-request.ts#L488-L534) | P02 P03 P05 | V2 固定快照 |
+| O-S13 | S | 重试决策/事件 | [原记录](cases/source-audit-04.md) | [24069cd33324](https://github.com/anomalyco/opencode/blob/24069cd333249f55fa7efa7165931ef2b442c5b6/packages/core/src/session/runner/retry.ts#L30-L74) | P06 P12 P13 | 未审计所有内层重试 |
+| O-S14 | S | 用量与费用来源 | [原记录](cases/source-audit-04.md) | [24069cd33324](https://github.com/anomalyco/opencode/blob/24069cd333249f55fa7efa7165931ef2b442c5b6/packages/core/src/session/usage.ts#L11-L35) | P02 P13 | 非实际账单验证 |
+| O-D02 | D | 供应商 timeout 文档 | [原记录](cases/source-audit-04.md) | [官方，12-28查阅](https://opencode.ai/docs/providers) | P02 P13 | 官方接口 |
+| G-S10 | S | 组合模型路由 | [原记录](cases/source-audit-04.md) | [65067659da4d](https://github.com/google-gemini/gemini-cli/blob/65067659da4db7a7f354379b7aa118b3cf2b749a/packages/core/src/routing/modelRouterService.ts#L39-L67) | P02 P13 | 未测分类质量 |
+| G-S11 | S | 可用性与模型 fallback | [原记录](cases/source-audit-04.md) | [65067659da4d](https://github.com/google-gemini/gemini-cli/blob/65067659da4db7a7f354379b7aa118b3cf2b749a/packages/core/src/fallback/handler.ts#L35-L98) | P02 P12 P13 | 未测远端服务 |
+| G-S12 | S | 分类重试与额度 | [原记录](cases/source-audit-04.md) | [65067659da4d](https://github.com/google-gemini/gemini-cli/blob/65067659da4db7a7f354379b7aa118b3cf2b749a/packages/core/src/utils/retry.ts#L284-L322) | P02 P06 P13 | 未测实际限流 |
+| G-D03 | D | 公开路由/选择 | [原记录](cases/source-audit-04.md) | [官方，12-28查阅](https://geminicli.com/docs/cli/model-routing/) | P02 P09 P13 | Gemini CLI 文档 |
+| GO-S03 | S | 操作组件与 inference | [原记录](cases/source-audit-04.md) | [250d77def390](https://github.com/aaif-goose/goose/blob/250d77def390b48065d22aa8841e1404361b69d8/crates/goose/src/agents/state_machine_builder.rs#L174-L240) | P03 P05 P06 P09 P13 | 未审计外部状态机 crate |
+| GO-S04 | S | turn guard、审批续跑 | [原记录](cases/source-audit-04.md) | [250d77def390](https://github.com/aaif-goose/goose/blob/250d77def390b48065d22aa8841e1404361b69d8/crates/goose/src/agents/services.rs#L1002-L1026) | P06 P07 P08 P12 | 不代表任意工作可续跑 |
+| GO-S05 | S | provider/agent backend | [原记录](cases/source-audit-04.md) | [250d77def390](https://github.com/aaif-goose/goose/blob/250d77def390b48065d22aa8841e1404361b69d8/crates/goose/src/agents/provider_manager.rs#L88-L133) | P02 P07 P12 | 对端 agent 未审计 |
+| GO-S06 | S | 事件边界、schedule 关联 | [原记录](cases/source-audit-04.md) | [250d77def390](https://github.com/aaif-goose/goose/blob/250d77def390b48065d22aa8841e1404361b69d8/crates/goose/src/agents/services.rs#L1044-L1067) | P02 P12 P13 | 非调度器完整审计 |
+| LG-S01 | S | 任务完成/错误写入 | [原记录](cases/source-audit-04.md) | [b792412387b6](https://github.com/langchain-ai/langgraph/blob/b792412387b682fae4e5468f39e197d6bafccd52/libs/langgraph/langgraph/pregel/_runner.py#L588-L628) | P06 P07 P10 | 未实测 saver |
+| LG-S02 | S | pending writes 与 tick | [原记录](cases/source-audit-04.md) | [b792412387b6](https://github.com/langchain-ai/langgraph/blob/b792412387b682fae4e5468f39e197d6bafccd52/libs/langgraph/langgraph/pregel/_loop.py#L492-L548) | P06 P07 | 未实测 saver |
+| LG-D01 | D | checkpointer 与 store | [原记录](cases/source-audit-04.md) | [官方，12-28查阅](https://docs.langchain.com/oss/python/langgraph/persistence) | P03 P07 | 官方文档 |
+| LG-D02 | D | 入口重放及幂等 | [原记录](cases/source-audit-04.md) | [官方，12-28查阅](https://docs.langchain.com/oss/python/langgraph/functional-api) | P05 P06 P07 | 官方文档，非生产观察 |
+| LG-D03 | D | 确定性/模型节点 | [原记录](cases/source-audit-04.md) | [官方，12-28查阅](https://docs.langchain.com/oss/python/langgraph/overview) | P06 P09 | 官方文档 |
+
 ## 观察证据 O
 
 | ID | 实验 | 结果 | 问题 | 局限 |
@@ -88,10 +111,13 @@
 | E-O02 | [延迟可见性反例](../experiments/stale-lookup-results.md) | 6/6 unittest，12 组合 | P05 P06 P07 | 单线程延迟读模拟 |
 | E-O03 | [并发幂等与 TTL](../experiments/concurrent-idempotency-results.md) | 5/5 unittest，12 次并发及进程退出测试 | P05 P06 P07 P08 | SQLite 同库原子效果模拟，无外部服务 |
  
+| E-O04 | [预算准入竞态](../experiments/budget-reservation-results.md) | 5/5 unittest | P06 P13 | 单进程线程合成费用 |
+
 ## 推论索引（不计为产品证据）
 
 - I-01/02/03：[实证 01](cases/source-audit-01.md) 的生命周期、数据契约与压缩调度。
 - I-04/05：[实证 03](cases/source-audit-03.md) 的分层权限、分离历史/状态/世界效果。
+- I-06/07/08：[实证 04](cases/source-audit-04.md) 的路由机制区别、预算控制点及可续跑工作边界。
 - 方案卡中 I 是设计推论或候选机制，不是产品已有保证；简写如 C-S01/02 表示 C-S01、C-S02。
 
 待补：模型适配、实际平台执行隔离、跨进程恢复、外部协议实现、资源预算、Goose 运行时、工作流框架。无来源主张须标 I/U，不为凑数量分配 S。
