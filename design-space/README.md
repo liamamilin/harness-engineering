@@ -27,4 +27,4 @@
 - [P02 模型接入与选择](model-and-routing.md)：适配、能力矩阵、初选与 fallback。
 - [P13 资源、预算与调度](resource-and-scheduling.md)：准入、预留结算、重试、调度和恢复。
 
-14 个问题入口已有方案覆盖，仍需检查组合、形成最终选型指南和验收标准。现有卡是设计候选，不代表全部上游已实测。证据 ID 见 [统一索引](../research/evidence-index.md)。
+14 个问题入口已有方案覆盖，已形成 [架构选型与组合手册](architecture-selection.md)，仍需最终交叉验收。现有卡是设计候选，不代表全部上游已实测。证据 ID 见 [统一索引](../research/evidence-index.md)。
