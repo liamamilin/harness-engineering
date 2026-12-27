@@ -8,3 +8,5 @@
 - 源码入口：[openai/codex](https://github.com/openai/codex)。
 
 下一步：锁定版本；追踪入口至一次 turn 的模型请求、工具调度、状态写入、压缩和终止；比较 App Server 协议与核心运行逻辑。云端特有实现保持未知。
+
+**后续进度：** 已固定公开 core 源码并追踪 regular task → run_turn → sampling → 工具 → 继续或 stop hook，证据 C-S01–C-S05 见[源码实证 01](source-audit-01.md)。
