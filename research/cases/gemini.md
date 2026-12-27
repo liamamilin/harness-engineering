@@ -15,3 +15,4 @@
 ## 后续专项取证
 - [Gemini CLI 固定版本源码实证](source-audit-01.md)。
 - [Antigravity 独立产品边界](antigravity.md)：公开行为与内部未知，不将 Gemini CLI 源码直接归属于 Antigravity。
+- [第三批源码实证](source-audit-03.md) G-S06–G-S09、G-D01/02（执行、沙箱扩权、记录与 headless 事件）。
