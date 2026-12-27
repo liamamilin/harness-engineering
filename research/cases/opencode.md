@@ -12,3 +12,4 @@
 **后续进度：** 已固定源码版本，当前路径为 packages/core/src/session/runner 等，证据 O-S01–O-S05 见[源码实证 01](source-audit-01.md)。
 
 第三批：见 [权限与存储](source-audit-03.md) O-S06–O-S10、O-D01；实际 OS 强制、外部 HTTP 桥仍是缺口。
+- [第四批源码实证](source-audit-04.md) O-S11–14、O-D02：适配、timeout、请求与费用来源。
