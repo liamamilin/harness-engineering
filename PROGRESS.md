@@ -32,3 +32,18 @@
 ### 同轮实验补充
 - 已完成上述下一轮事项 3 的最小模拟原型（下一轮无需重复实现）：[代码](experiments/tool_recovery_demo.py)、[实测结果](experiments/tool-recovery-results.md)。6/6 unittest 通过，12 个策略×故障组合记录。
 - 尚需并发、延迟可见、跨进程持久化或真实模型实验；不要将这个确定性模拟误认为三套产品均已验证。
+
+## 2026-12-28 第二轮：接口、长任务、跨产品与验证
+- [Claude Agent SDK 与长任务](research/cases/claude-sdk-and-long-running.md)：固定 Python SDK 客户端、公开 hook/会话接口、官方长任务实验；客户端不是闭源 CLI 内核。提交 346b0a9cc5e2ce5aba44945e4dd1fa7ac84fc279。
+- [Antigravity](research/cases/antigravity.md)：项目、工作树、远程执行、浏览器、授权与工件的公开证据；内部实现未知。提交 ddc80e2bf0f87e95c41f73fa3d901dad363e601c。
+- [源码实证 02](research/cases/source-audit-02.md)：固定 Aider、OpenHands SDK、Goose 源码，分析仓库结构地图、编辑/测试、事件历史/活跃视图、配方声明；Goose 执行循环仍需深读。提交 96bf6849bca0b757f53c0bde12bf4531cfbecda5。
+- [知识与行动](design-space/knowledge-and-action.md)（P03/P04/P05）和[交付与验证](design-space/delivery-and-verification.md)（P01/P09/P10/P11/P14）补充机制、取舍、失效及组合；提交 9b38df5ec3cbc2bfc568d845fd0f94a424d5ba67、d98238cc1a7c734587a00e6bd713836af7cdb043。
+- [问题地图](cognition/problem-map.md) 细化：任务合同与评估、项目/会话/执行环境/交付物分离、模型能力与编排复杂度的关系；暂保留编号，继续反例检验。已更新案例和方案索引。
+- [延迟可见性故障注入](experiments/stale-lookup-results.md)：6/6 测试、12 个组合；3 次查无仍不能区分已提交与未提交，补充恢复契约。代码 c6b5012481167457c930aef4eee163be8df9e421，结果 f3a0e45ded1ceffb1fe490262006c678c7440a4e。本轮无实际模型/上游运行、真实网络、并发或持久化实验；官方实验也不能直接归因为 Harness 单项改进。
+
+### 下一轮优先（以本清单为准）
+1. 深追第一批已固定 Codex、OpenCode、Gemini CLI 的 tool executor、policy/sandbox、store 和 API 协议。优先补 P08/P12，查失败路径、权限决策落点和可观察状态，避免重复已有 loop。
+2. 为所有已登记证据 ID 构建统一反向索引（文件、类型、固定版本、对应问题及局限），检查重复 ID、断链、跨案例引用。
+3. 补齐 P02 模型适配、P08 策略、P12 产品交互和 P13 资源调度专项卡。进一步深读 Goose 执行侧；适度纳入 LangGraph/PydanticAI 等工作流框架对照，而非无限增加产品。
+4. 后续实验：并发副作用与 key 负载冲突/保留期、跨进程日志恢复；此前两次确定性模拟勿重复实现。真实模型比较需明确预算、初始环境、模型与验收条件。
+5. 根据上述材料重构认知 V0.2，审查覆盖和组合，形成可复用选型指南及验收标准，剩余未知保留在证据缺口清单。
