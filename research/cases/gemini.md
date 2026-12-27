@@ -9,3 +9,5 @@
 - G05：[官网](https://geminicli.com/) 当前显示 Gemini CLI 正迁移至 Antigravity；不能将旧 CLI 源码直接归为继任产品内部实现。
 
 下一步：核实官方源码及最后维护版本；追踪 core loop、工具 registry、policy、context 的源码；Antigravity 单开闭源案例。
+
+**后续进度：** 已固定 Gemini CLI 源码并跟踪交互 CLI 路径，证据 G-S01–G-S05 见[源码实证 01](source-audit-01.md)。Antigravity 不在本次源码证据范围内。
