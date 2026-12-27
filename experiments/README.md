@@ -15,3 +15,4 @@
 - [延迟可见性对账反例](stale-lookup-results.md)：[Python 源码](stale_lookup_demo.py)，6/6 测试通过，12 个组合；检验单次查无、有限轮询与服务端幂等契约。
 - [并发幂等、TTL 与提交后进程崩溃](concurrent-idempotency-results.md)：[Python 源码](concurrent_idempotency_demo.py)，5/5 通过；SQLite 多进程本地实验，无真实模型。
 - [并发预算准入与未知费用](budget-reservation-results.md)：[代码](budget_reservation_demo.py)，5/5 通过；线程竞态与预留上界，不是实际费用。
+- [最小 Harness 组合实验](integrated-harness-results.md)：[原型与测试](../prototype/README.md)，9/9 通过；真实子进程两种崩溃点，两个本地 SQLite 文件，不含真实模型与生产服务。
