@@ -14,3 +14,4 @@
 - [工具副作用恢复模拟](tool-recovery-results.md)：[Python 源码](tool_recovery_demo.py)，6 个测试通过。尚未执行真实模型对照实验。
 - [延迟可见性对账反例](stale-lookup-results.md)：[Python 源码](stale_lookup_demo.py)，6/6 测试通过，12 个组合；检验单次查无、有限轮询与服务端幂等契约。
 - [并发幂等、TTL 与提交后进程崩溃](concurrent-idempotency-results.md)：[Python 源码](concurrent_idempotency_demo.py)，5/5 通过；SQLite 多进程本地实验，无真实模型。
+- [并发预算准入与未知费用](budget-reservation-results.md)：[代码](budget_reservation_demo.py)，5/5 通过；线程竞态与预留上界，不是实际费用。
