@@ -19,8 +19,16 @@
 - 不把某次基准成绩归因给 Harness，除非模型、任务与预算等混杂变量得到控制。
 - 方案卡必须回指证据；已知未知不能被包装为结论。
 
+## 推荐阅读顺序
+
+1. 先读 [当前认知 V0.2](cognition/model-v0.2.md)，建立因果坐标系。
+2. 看 [案例索引](research/cases/README.md) 和 [97 条产品证据](research/evidence-index.md)，以真实做法校准认知。
+3. 按 [14 类问题方案索引](design-space/README.md) 查机制、前提、代价和失效；用 [架构组合手册](design-space/architecture-selection.md) 设计自己的系统。
+4. 运行 [最小原型](prototype/README.md) 和 [五组实验](experiments/README.md)，理解工程契约如何在实现中相接。
+
 ## 研究入口
 
+- [V0.2 阶段验收、设计任务卡与后续验证清单](research/acceptance-v0.2.md)
 - [研究章程与执行规则](research/charter.md)
 - [当前认知 V0.2：从约束到工程契约](cognition/model-v0.2.md)
 - [初始认知 V0.1](cognition/initial-model.md)
@@ -34,4 +42,4 @@
 - [实验路线](experiments/README.md)
 - [进度日志](PROGRESS.md)
 
-当前已建立四批产品实证、14 个问题的候选方案空间、统一证据索引及可执行小实验；架构选型与最小原型已完成，继续最终交叉验收，认知模型不视为最终结论。
+**V0.2 设计知识库阶段已验收（2026-12-28）。** 97 条产品证据（59 S、38 D），5 组本地 O 实验（31 项测试通过），14 类问题的方案空间、五种架构剖面和可运行原型。尚无真实模型/生产实验结论；具体边界和后续研究见阶段验收。
