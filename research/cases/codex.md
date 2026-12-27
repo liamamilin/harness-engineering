@@ -12,3 +12,4 @@
 **后续进度：** 已固定公开 core 源码并追踪 regular task → run_turn → sampling → 工具 → 继续或 stop hook，证据 C-S01–C-S05 见[源码实证 01](source-audit-01.md)。
 
 第三批：见 [授权、执行、存档与协议](source-audit-03.md) C-S06–C-S10、C-D01/02；云端服务及底层沙箱强度仍未审计。
+- [第四批源码实证](source-audit-04.md) C-S11–14：wire API、传输退避与预算控制。
