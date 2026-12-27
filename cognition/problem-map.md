@@ -47,3 +47,10 @@ P01 给出 P10 的验收依据；P03 依赖 P04/P07 的状态；P05 必须经过
 - P07/P12/P13：canonical history、派生索引、UI 事件、活跃 worker 与真实外部操作是五类状态；客户端重连协议与进程恢复协议不同，可能缺开头事件或只剩会话存档。
 - P08/P12：在场审批、无人值守的限制条款和断线后待决请求是不同人机契约，日志需记录决定的实际作用域与执行关联。
 见 [P08](../design-space/authorization-and-isolation.md)、[P12](../design-space/interaction-and-protocol.md)。尚不足以认定任何产品安全强度；V0.2 在 P02/P13 补齐后整合。
+
+## 第四批案例校正（2026-12-28）
+[实证 04](../research/cases/source-audit-04.md) 补充：
+- P02：模型能力/版本/自定义 provider 与传输协议、任务初选/故障 fallback、辅助模型及另一个 agent backend 的委托应分别建模；路由后必须重算上下文、工具、授权与费用。
+- P13：资源上限、软提醒、原子准入、预留、实际/未知计费和对账不同；上下文容量不是任务总预算。失败回执不代表没有计费。见 [预算实验](../experiments/budget-reservation-results.md)。
+- P06/P07：控制可采用组合操作组件或 graph/传统工作流；checkpoint 与 task result 允许部分重放，但未完成的外部动作仍须确认。主流程的确定性与节点的非确定性不同。
+- 至此 14 个入口均有 [方案卡](../design-space/README.md) 覆盖；下一阶段将其重构为因果推导与工程契约，同时保持编号稳定。
