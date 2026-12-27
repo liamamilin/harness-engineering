@@ -24,4 +24,7 @@
 - [P08 授权与隔离](authorization-and-isolation.md)：目录、资源决策、执行面、扩权及审计。
 - [P12 产品接入与协议](interaction-and-protocol.md)：双向交互、事件与快照、生命周期及交付物。
 
-仍需补全 P02 和 P13 专项、组合实证及最终选型指南。现有卡并非完备。证据 ID 见 [统一索引](../research/evidence-index.md)。
+- [P02 模型接入与选择](model-and-routing.md)：适配、能力矩阵、初选与 fallback。
+- [P13 资源、预算与调度](resource-and-scheduling.md)：准入、预留结算、重试、调度和恢复。
+
+14 个问题入口已有方案覆盖，仍需检查组合、形成最终选型指南和验收标准。现有卡是设计候选，不代表全部上游已实测。证据 ID 见 [统一索引](../research/evidence-index.md)。
