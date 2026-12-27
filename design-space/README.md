@@ -21,4 +21,7 @@
 - [P03/P04/P05 知识获取与行动](knowledge-and-action.md)：仓库地图、按需观察、工具粒度与反馈。
 - [P01/P09/P10/P11/P14 交付与验证](delivery-and-verification.md)：任务合同、工作分配、独立评估、环境与反馈。
 
-仍需补全 P02、P08、P12、P13 专项及相互组合的实证，现有卡并非最终完备。
+- [P08 授权与隔离](authorization-and-isolation.md)：目录、资源决策、执行面、扩权及审计。
+- [P12 产品接入与协议](interaction-and-protocol.md)：双向交互、事件与快照、生命周期及交付物。
+
+仍需补全 P02 和 P13 专项、组合实证及最终选型指南。现有卡并非完备。证据 ID 见 [统一索引](../research/evidence-index.md)。
