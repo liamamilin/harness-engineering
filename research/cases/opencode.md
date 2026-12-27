@@ -8,3 +8,5 @@
 - 源码入口：[anomalyco/opencode](https://github.com/anomalyco/opencode)。
 
 下一步：固定 commit，追踪 prompt/session/processor、模型适配、工具注册、compaction、permission、插件事件与任务恢复；上述是建议检索目标而非已经验证的路径。
+
+**后续进度：** 已固定源码版本，当前路径为 packages/core/src/session/runner 等，证据 O-S01–O-S05 见[源码实证 01](source-audit-01.md)。
