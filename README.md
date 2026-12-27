@@ -22,6 +22,7 @@
 ## 研究入口
 
 - [研究章程与执行规则](research/charter.md)
+- [当前认知 V0.2：从约束到工程契约](cognition/model-v0.2.md)
 - [初始认知 V0.1](cognition/initial-model.md)
 - [工程问题地图](cognition/problem-map.md)
 - [调研方法](research/method.md)
@@ -31,4 +32,4 @@
 - [实验路线](experiments/README.md)
 - [进度日志](PROGRESS.md)
 
-以上是拟定结构，研究文件将分阶段落地，初始认知不视为最终结论。
+当前已建立四批产品实证、14 个问题的候选方案空间、统一证据索引及可执行小实验；继续完善组合选型与验收，认知模型不视为最终结论。
