@@ -29,7 +29,9 @@
 - [案例索引](research/cases/README.md)
 - [统一证据索引](research/evidence-index.md)
 - [方案空间](design-space/README.md)
+- [架构选型与组合手册](design-space/architecture-selection.md)
+- [可运行最小 Harness 原型](prototype/README.md)
 - [实验路线](experiments/README.md)
 - [进度日志](PROGRESS.md)
 
-当前已建立四批产品实证、14 个问题的候选方案空间、统一证据索引及可执行小实验；继续完善组合选型与验收，认知模型不视为最终结论。
+当前已建立四批产品实证、14 个问题的候选方案空间、统一证据索引及可执行小实验；架构选型与最小原型已完成，继续最终交叉验收，认知模型不视为最终结论。
