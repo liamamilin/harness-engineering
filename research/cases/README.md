@@ -9,7 +9,7 @@
 | [Gemini CLI / Antigravity](gemini.md) | CLI 固定源码、Antigravity 公开边界 | core/tool/policy、继任产品边界 |
 | [OpenCode](opencode.md) | 固定 V2 源码及公开接口 | 多模型适配、权限和上下文 |
 
-后续候选：Cline、Roo Code、LangGraph、PydanticAI、SWE-agent、AutoGen、CrewAI 等。先核实项目状态和源码可用性，再进入案例库。
+已补充 Aider、OpenHands SDK、Goose、LangGraph 四组差异化案例（见下）。后续可按新机制与未解决问题选择 Cline、Roo Code、PydanticAI、SWE-agent、AutoGen、CrewAI 等，不将新增产品数量设为验收目标。
 
 ## 固定版本实证
 - [三套开源 Harness 的核心执行链、控制与上下文](source-audit-01.md)：固定 Codex、OpenCode、Gemini CLI commit，记录 15 项源码证据；非运行性能测试。
