@@ -18,3 +18,7 @@
 ## 已扩展的方案空间
 - [P06/P07 控制与恢复](control-and-recovery.md)：运行边界、状态与副作用恢复。
 - [P03/P13 上下文压缩调度](context-scheduling.md)：同步、后台、overflow 与原生压缩。
+- [P03/P04/P05 知识获取与行动](knowledge-and-action.md)：仓库地图、按需观察、工具粒度与反馈。
+- [P01/P09/P10/P11/P14 交付与验证](delivery-and-verification.md)：任务合同、工作分配、独立评估、环境与反馈。
+
+仍需补全 P02、P08、P12、P13 专项及相互组合的实证，现有卡并非最终完备。
