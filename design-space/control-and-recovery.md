@@ -44,3 +44,6 @@
 
 ## 幂等键并发/有效期校正（2026-12-28）
 [SQLite 多进程实验 E-O03](../experiments/concurrent-idempotency-results.md) 的 12 次并发同键调用仅产生一次效果；提交后进程退出时新连接可重放，但键到期后再调用产生第二次效果，payload 改变应在有效期内判冲突。建议将 scope、操作身份、canonical payload digest、retention 与重试截止时刻纳入恢复契约；仅同一服务内原子效果/键写入得到验证，外部副作用仍需对账或补偿。
+
+## 混合控制的产品证据补充
+[实证 04](../research/cases/source-audit-04.md) GO-S03/04 展示 operation + inference 与待决审批续跑；LG-S01/02、LG-D02 展示 task writes/checkpoint 与入口重放。确定性控制边界不意味着外部操作恰好一次；未完成节点可能再执行，仍需幂等/对账。
