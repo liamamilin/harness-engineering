@@ -94,9 +94,9 @@
 | O-S12 | S | 能力适配、请求与缓存 | [原记录](cases/source-audit-04.md) | [24069cd33324](https://github.com/anomalyco/opencode/blob/24069cd333249f55fa7efa7165931ef2b442c5b6/packages/core/src/session/model-request.ts#L488-L534) | P02 P03 P05 | V2 固定快照 |
 | O-S13 | S | 重试决策/事件 | [原记录](cases/source-audit-04.md) | [24069cd33324](https://github.com/anomalyco/opencode/blob/24069cd333249f55fa7efa7165931ef2b442c5b6/packages/core/src/session/runner/retry.ts#L30-L74) | P06 P12 P13 | 未审计所有内层重试 |
 | O-S14 | S | 用量与费用来源 | [原记录](cases/source-audit-04.md) | [24069cd33324](https://github.com/anomalyco/opencode/blob/24069cd333249f55fa7efa7165931ef2b442c5b6/packages/core/src/session/usage.ts#L11-L35) | P02 P13 | 非实际账单验证 |
-| O01 | D | Compaction | [原记录](cases/opencode.md) | [官方，12-28查阅](https://opencode.ai/docs/compaction/) | P03 P07 | 固定 V2 快照，不能外推 V1 |
-| O02 | D | Permissions | [原记录](cases/opencode.md) | [官方，12-28查阅](https://opencode.ai/docs/permissions/) | P08 | 固定 V2 快照，不能外推 V1 |
-| O03 | D | Agents | [原记录](cases/opencode.md) | [官方，12-28查阅](https://opencode.ai/docs/agents/) | P06 P09 | 固定 V2 快照，不能外推 V1 |
+| O01 | D | Compaction | [原记录](cases/opencode.md) | [官方，12-28查阅](https://opencode.ai/docs/compaction/) | P03 P07 | 公开文档，非固定版本源码；默认行为需按版本核验 |
+| O02 | D | Permissions | [原记录](cases/opencode.md) | [官方，12-28查阅](https://opencode.ai/docs/permissions/) | P08 | 公开文档，非固定版本源码；默认行为需按版本核验 |
+| O03 | D | Agents | [原记录](cases/opencode.md) | [官方，12-28查阅](https://opencode.ai/docs/agents/) | P06 P09 | 公开文档，非固定版本源码；默认行为需按版本核验 |
 | OH-D01 | D | 会话架构 | [原记录](cases/source-audit-02.md) | [官方，12-28查阅](https://docs.openhands.dev/sdk/arch/conversation) | P07 P12 | SDK，非全部产品 |
 | OH-S01 | S | 事件历史与视图 | [原记录](cases/source-audit-02.md) | [29b3f1b7f596](https://github.com/OpenHands/software-agent-sdk/blob/29b3f1b7f596732e7ef3c75aa9e08fbe6290df49/openhands-sdk/openhands/sdk/conversation/state.py#L491-L540) | P03 P07 P12 | SDK，非全部产品 |
 | OH-S02 | S | 状态持久化 | [原记录](cases/source-audit-02.md) | [29b3f1b7f596](https://github.com/OpenHands/software-agent-sdk/blob/29b3f1b7f596732e7ef3c75aa9e08fbe6290df49/openhands-sdk/openhands/sdk/conversation/state.py#L783-L828) | P07 | SDK，非全部产品 |
