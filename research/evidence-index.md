@@ -110,6 +110,7 @@
 | E-O02 | [延迟可见性反例](../experiments/stale-lookup-results.md) | 6/6 unittest，12 组合 | P05 P06 P07 | 单线程延迟读模拟 |
 | E-O03 | [并发幂等与 TTL](../experiments/concurrent-idempotency-results.md) | 5/5 unittest，12 次并发及进程退出测试 | P05 P06 P07 P08 | SQLite 同库原子效果模拟，无外部服务 |
 | E-O04 | [预算准入竞态](../experiments/budget-reservation-results.md) | 5/5 unittest | P06 P13 | 单进程线程合成费用 |
+| E-O05 | [最小 Harness 组合](../experiments/integrated-harness-results.md) | 9/9 unittest，两种子进程崩溃点 | P01 P04 P05 P06 P07 P08 P10 P13 | 模拟模型、双 SQLite、单 worker |
 
 ## 推论索引（不计为产品证据）
 
@@ -118,4 +119,4 @@
 - I-06/07/08：[实证 04](cases/source-audit-04.md) 的路由机制区别、预算控制点及可续跑工作边界。
 - 方案卡中 I 是设计推论或候选机制，不是产品已有保证；简写如 C-S01/02 表示 C-S01、C-S02。
 
-待补：模型适配、实际平台执行隔离、跨进程恢复、外部协议实现、资源预算、Goose 运行时、工作流框架。无来源主张须标 I/U，不为凑数量分配 S。
+待验证：实际平台执行隔离、真实外部协议与跨系统恢复、真实费用、未审计的上游内部实现；模型适配、资源预算、Goose 及工作流框架已有局部证据。无来源主张须标 I/U，不为凑数量分配 S。
