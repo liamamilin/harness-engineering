@@ -16,3 +16,7 @@
 - [并发幂等、TTL 与提交后进程崩溃](concurrent-idempotency-results.md)：[Python 源码](concurrent_idempotency_demo.py)，5/5 通过；SQLite 多进程本地实验，无真实模型。
 - [并发预算准入与未知费用](budget-reservation-results.md)：[代码](budget_reservation_demo.py)，5/5 通过；线程竞态与预留上界，不是实际费用。
 - [最小 Harness 组合实验](integrated-harness-results.md)：[原型与测试](../prototype/README.md)，9/9 通过；真实子进程两种崩溃点，两个本地 SQLite 文件，不含真实模型与生产服务。
+
+- [机制配对消融 E-O06](evolution-results.md)：[代码](evolution_demo.py)，4 个反例、8 个配置结果、7/7 测试通过；无真实模型、API 成本或生产效能结论。
+- [架构生成规则回归](../synthesis/README.md)：16/16 规则测试；是架构候选生成器测试，不是模型效能证据。
+- [真实模型对照协议](real-model-protocol.md)：计划，尚未执行。
