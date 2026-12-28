@@ -1,0 +1,170 @@
+[
+  {
+    "path": "README.md",
+    "title": "Harness Engineering"
+  },
+  {
+    "path": "PROGRESS.md",
+    "title": "研究进度"
+  },
+  {
+    "path": "research/evidence-index.md",
+    "title": "统一证据索引 V0.1"
+  },
+  {
+    "path": "experiments/README.md",
+    "title": "实验路线"
+  },
+  {
+    "path": "research/method.md",
+    "title": "调研方法：证据先于结论"
+  },
+  {
+    "path": "research/acceptance-v0.2.md",
+    "title": "V0.2 阶段验收：从研究素材到设计知识库"
+  },
+  {
+    "path": "cognition/model-v0.2.md",
+    "title": "Agent Harness Engineering：认知模型 V0.2"
+  },
+  {
+    "path": "cognition/problem-map.md",
+    "title": "工程问题地图 V0.1"
+  },
+  {
+    "path": "design-space/README.md",
+    "title": "设计方案空间"
+  },
+  {
+    "path": "cognition/initial-model.md",
+    "title": "初始认知 V0.1：从预测器到交付系统"
+  },
+  {
+    "path": "design-space/architecture-selection.md",
+    "title": "从任务约束到 Harness 组合：选型手册 V0.2"
+  },
+  {
+    "path": "research/charter.md",
+    "title": "研究章程"
+  },
+  {
+    "path": "prototype/README.md",
+    "title": "可运行的最小 Harness（标准库 Python）"
+  },
+  {
+    "path": "research/cases/README.md",
+    "title": "案例索引"
+  },
+  {
+    "path": "research/cases/claude-sdk-and-long-running.md",
+    "title": "Claude Code / Agent SDK / Managed Agents：三个不同层次的 Harness"
+  },
+  {
+    "path": "patterns/README.md",
+    "title": "Harness 设计模式库 V0.3-alpha"
+  },
+  {
+    "path": "design-space/control-and-recovery.md",
+    "title": "P06/P07 控制与恢复：运行边界的方案空间 V0.1"
+  },
+  {
+    "path": "experiments/evolution-results.md",
+    "title": "机制演化的首批配对消融（确定性实验）"
+  },
+  {
+    "path": "research/cases/source-audit-02.md",
+    "title": "源码实证 02：Aider、OpenHands SDK、Goose 的差异化机制"
+  },
+  {
+    "path": "research/cases/antigravity.md",
+    "title": "Google Antigravity：以任务环境、可见交付与远端运行扩展 Harness"
+  },
+  {
+    "path": "patterns/failure-modes.md",
+    "title": "Harness 失败案例库 V0.3-alpha"
+  },
+  {
+    "path": "experiments/real-model-protocol.md",
+    "title": "真实模型 Harness 消融实验协议（计划，尚未执行）"
+  },
+  {
+    "path": "experiments/tool-recovery-results.md",
+    "title": "工具副作用恢复：最小故障注入实验"
+  },
+  {
+    "path": "synthesis/README.md",
+    "title": "架构生成方法论 V0.3-alpha"
+  },
+  {
+    "path": "research/cases/source-audit-01.md",
+    "title": "源码实证 01：三个 Harness 的单步执行、控制与上下文"
+  },
+  {
+    "path": "design-space/context-scheduling.md",
+    "title": "P03/P13：上下文压缩的时机与调度 V0.1"
+  },
+  {
+    "path": "design-space/model-and-routing.md",
+    "title": "P02 模型接入、适配与选择（Model Integration & Routing）V0.1"
+  },
+  {
+    "path": "design-space/interaction-and-protocol.md",
+    "title": "P12：产品接入、交互与生命周期协议 V0.1"
+  },
+  {
+    "path": "design-space/authorization-and-isolation.md",
+    "title": "P08：授权、隔离与审计的方案空间 V0.1"
+  },
+  {
+    "path": "research/cases/source-audit-03.md",
+    "title": "源码实证 03：授权、物理执行、存档与客户端"
+  },
+  {
+    "path": "design-space/resource-and-scheduling.md",
+    "title": "P13 资源、预算与调度（Resource Budget & Scheduling）V0.1"
+  },
+  {
+    "path": "research/cases/source-audit-04.md",
+    "title": "源码实证 04：模型接入、路由、资源控制与混合运行时"
+  },
+  {
+    "path": "experiments/integrated-harness-results.md",
+    "title": "E-O05：最小 Harness 组合与真实进程中断"
+  },
+  {
+    "path": "design-space/knowledge-and-action.md",
+    "title": "P03/P04/P05：知识获取、模型视图与动作表示"
+  },
+  {
+    "path": "experiments/budget-reservation-results.md",
+    "title": "并发预算准入与未知费用：最小实验"
+  },
+  {
+    "path": "experiments/concurrent-idempotency-results.md",
+    "title": "并发幂等与提交后进程崩溃：SQLite 最小实验"
+  },
+  {
+    "path": "experiments/stale-lookup-results.md",
+    "title": "延迟可见性：工具对账的反例"
+  },
+  {
+    "path": "design-space/delivery-and-verification.md",
+    "title": "P01/P09/P10/P11/P14：任务环境、质量验证与长期交付"
+  },
+  {
+    "path": "research/cases/codex.md",
+    "title": "Codex：首轮公开资料"
+  },
+  {
+    "path": "research/cases/gemini.md",
+    "title": "Gemini CLI / Antigravity：首轮公开资料"
+  },
+  {
+    "path": "research/cases/opencode.md",
+    "title": "OpenCode：首轮公开资料"
+  },
+  {
+    "path": "research/cases/claude.md",
+    "title": "Claude Code / Agent SDK：首轮公开资料"
+  }
+]
