@@ -50,3 +50,10 @@
 - [15 个设计模式](patterns/README.md) 与 [12 个失败案例](patterns/failure-modes.md)：按约束选择、诊断与组合，不是必装组件清单。
 - [首批机制配对消融](experiments/evolution-results.md)：4 个对照、8 个配置结果、7 项测试通过；确定性脚本，不是 LLM 基准。
 - [真实模型实验协议](experiments/real-model-protocol.md)：尚未运行，待明确模型、授权、预算与任务环境。
+
+
+## 在线知识库（GitHub Pages）
+
+静态知识库已加入仓库，支持目录、文档内章节、全文检索及直接文档链接。**发布前需由管理员完成 [Pages 设置](https://github.com/liamamilin/harness-engineering/settings/pages)**（Deploy from a branch → main → /(root) → Save）。启用后访问 [在线阅读站](https://liamamilin.github.io/harness-engineering/)。详细说明见 [发布与维护指南](pages/README.md)。
+
+[配对实验执行器](experiments/paired-runner.md) 已加入实验路线；脚本模式 5 项测试通过，真实模型模式尚未运行。
