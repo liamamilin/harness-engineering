@@ -6,14 +6,14 @@
   const catalog = new Map();
   const cache = new Map();
   const pending = new Map();
-  let active = "", generation = 0, searchGeneration = 0, indexing = null;
+  let active = "", generation = 0, indexing = null;
   const groups = [
     ["核心认知", p => p.startsWith("cognition/"), "cognition/model-v0.2.md"],
     ["产品研究", p => p.startsWith("research/cases/") || p === "research/evidence-index.md", "research/cases/README.md"],
     ["方案空间", p => p.startsWith("design-space/"), "design-space/README.md"],
     ["架构生成", p => p.startsWith("synthesis/") || p.startsWith("patterns/"), "synthesis/README.md"],
     ["原型与实验", p => p.startsWith("prototype/") || p.startsWith("experiments/"), "experiments/README.md"],
-    ["项目与研究方法", p => p === "README.md" || p === "PROGRESS.md" || p.startsWith("research/"), "README.md"]
+    ["项目与研究方法", p => p === "README.md" || p === "PROGRESS.md" || (p.startsWith("research/") || p.startsWith("pages/")), "README.md"]
   ];
   const cards = [
     ["FOUNDATION", "核心认知", "从目标、世界状态与模型边界推导工程契约。", "cognition/model-v0.2.md"],
