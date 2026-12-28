@@ -1,6 +1,6 @@
 # 统一证据索引 V0.1
 
-更新：2026-12-28。共 97 条产品证据（59 S、38 D），另有五条本地实验 O；推论 I 单独记录，不视为实证。编号保留历史兼容（C01/A01/G01/O01 等初始编号均为 D；A-D04 等沿用既有）。每行的案例链接指向原始主张、完整多来源与限定；来源栏只列首要链接。D 中固定仓库说明有 commit 但仍是文档，不计 S。P 编号见 [问题地图](../cognition/problem-map.md)。
+更新：2026-12-28。共 97 条产品证据（59 S、38 D），另有六条本地实验 O；推论 I 单独记录，不视为实证。编号保留历史兼容（C01/A01/G01/O01 等初始编号均为 D；A-D04 等沿用既有）。每行的案例链接指向原始主张、完整多来源与限定；来源栏只列首要链接。D 中固定仓库说明有 commit 但仍是文档，不计 S。P 编号见 [问题地图](../cognition/problem-map.md)。
 
 | ID | 类型 | 机制 | 案例 | 来源 / 版本 | 对应问题 | 局限 |
 |---|---|---|---|---|---|---|
@@ -111,6 +111,7 @@
 | E-O03 | [并发幂等与 TTL](../experiments/concurrent-idempotency-results.md) | 5/5 unittest，12 次并发及进程退出测试 | P05 P06 P07 P08 | SQLite 同库原子效果模拟，无外部服务 |
 | E-O04 | [预算准入竞态](../experiments/budget-reservation-results.md) | 5/5 unittest | P06 P13 | 单进程线程合成费用 |
 | E-O05 | [最小 Harness 组合](../experiments/integrated-harness-results.md) | 9/9 unittest，两种子进程崩溃点 | P01 P04 P05 P06 P07 P08 P10 P13 | 模拟模型、双 SQLite、单 worker |
+| E-O06 | [机制配对消融](../experiments/evolution-results.md) | 7/7 unittest，4 对、8 个配置结果 | P03 P06 P08 P10 | 定义好的脚本与合成任务，非 LLM 或生产效能验证 |
 
 ## 推论索引（不计为产品证据）
 
