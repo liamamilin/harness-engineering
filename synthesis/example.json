@@ -1,0 +1,18 @@
+{
+  "goal": "Maintain a repository overnight and report verified patches",
+  "acceptance": "Review diff, run independent tests, reconcile remote commit, obtain final review",
+  "world": "write",
+  "control": "adaptive",
+  "acceptance_kind": "hybrid",
+  "context_overflow": true,
+  "resume_required": true,
+  "uncertain_effect": true,
+  "receipt_available": true,
+  "parallel_requested": true,
+  "independent_work": false,
+  "merge_defined": false,
+  "hard_budget": true,
+  "trusted_cost_bound": false,
+  "recurring": true,
+  "untrusted_input": true
+}
