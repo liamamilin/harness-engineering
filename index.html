@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="从裸模型出发，以真实产品证据、工程问题、设计空间和实验研究 Agent Harness Engineering。">
+<title>Harness Engineering · 工程知识库</title>
+<link rel="stylesheet" href="pages/style.css">
+<script defer src="pages/vendor/marked.js"></script>
+<script defer src="pages/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳至正文</a>
+<header class="top">
+  <button id="menu" class="icon-btn" aria-label="展开目录" aria-expanded="false">☰</button>
+  <a class="brand" href="./" aria-label="首页"><span class="mark" aria-hidden="true">H</span><span>Harness<span class="brand-sub"> Engineering</span></span></a>
+  <div class="top-right"><button id="search-open" class="search-button"><span aria-hidden="true">⌕</span> 搜索知识库 <kbd>Ctrl K</kbd></button><a class="repo-link" href="https://github.com/liamamilin/harness-engineering">GitHub ↗</a></div>
+</header>
+<div class="shell">
+<aside id="sidebar" class="sidebar" aria-label="知识库目录"><nav id="nav"></nav></aside>
+<main id="main" tabindex="-1">
+  <section id="home">
+    <div class="hero"><div class="eyebrow">AGENT SYSTEMS / RESEARCH</div><h1>Harness<br>Engineering<span class="accent">.</span></h1><p>从大语言模型的能力边界出发，研究如何让模型可靠地完成真实任务。</p><div class="hero-links"><a class="primary" href="?doc=cognition/model-v0.2.md">从核心认知开始 →</a><a class="secondary" href="?doc=synthesis/README.md">设计自己的 Harness</a></div></div>
+    <section class="overview"><h2>研究主线</h2><div class="chain" aria-label="研究路线"><span>裸模型</span><b>→</b><span>现实约束</span><b>→</b><span>工程问题</span><b>→</b><span>设计机制</span><b>→</b><span>实验验证</span></div>
+    <div class="cards" id="cards"></div></section>
+    <section class="overview"><div class="section-heading"><h2>研究状态</h2><a href="?doc=PROGRESS.md">进度日志 ↗</a></div><p class="note">V0.2 完成设计知识库阶段验收；V0.3-alpha 正在推进架构生成与机制实验。真实模型与生产效能验证尚未完成。</p><a href="?doc=README.md">查看项目说明与证据纪律 →</a></section>
+  </section>
+  <section id="reader" hidden>
+   <div class="reader-meta"><a href="./">首页</a><span id="breadcrumb"></span></div>
+   <article id="content" class="markdown" aria-live="polite"></article>
+   <div class="reader-footer"><a id="source" target="_blank" rel="noopener noreferrer">在 GitHub 查看源文件 ↗</a><button id="copy-link" class="secondary">复制本文链接</button></div>
+  </section>
+</main>
+<aside class="outline" id="outline" aria-label="本页目录" hidden><h2>本页目录</h2><nav id="toc"></nav></aside>
+</div>
+<dialog id="search-dialog"><form method="dialog" class="search-head"><label for="query">搜索知识库</label><button class="icon-btn" aria-label="关闭搜索">×</button></form><input id="query" type="search" placeholder="输入关键词、术语或证据编号…" autocomplete="off"><p id="search-status" role="status"></p><div id="results"></div></dialog>
+<footer class="footer">Harness Engineering · <a href="?doc=research/charter.md">研究章程</a> · <a href="https://github.com/liamamilin/harness-engineering">开源仓库</a></footer>
+<noscript>此网站需要 JavaScript 渲染 Markdown。请直接访问 <a href="https://github.com/liamamilin/harness-engineering">GitHub 仓库</a>。</noscript>
+</body></html>
