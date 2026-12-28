@@ -166,5 +166,13 @@
   {
     "path": "research/cases/claude.md",
     "title": "Claude Code / Agent SDK：首轮公开资料"
+  },
+  {
+    "path": "experiments/paired-runner.md",
+    "title": "配对实验执行器：单次生成、盲重试与独立验收"
+  },
+  {
+    "path": "pages/README.md",
+    "title": "GitHub Pages 阅读站"
   }
 ]
